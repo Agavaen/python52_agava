@@ -2,6 +2,7 @@ from django.db import models
 
 
 class Rubric(models.Model):
+    objects = None
     name = models.CharField(
         max_length=20,
         db_index=True,
